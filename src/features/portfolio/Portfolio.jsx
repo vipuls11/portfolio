@@ -9,22 +9,42 @@ import avInfoSystemImg from '../../assets/images/av-info-sytem.png';
 import openclawAiImg from '../../assets/images/openclaw-ai.png';
 import abacusImg from '../../assets/images/abacus.png';
 import jobPortalImg from '../../assets/images/job-portal.png';
+import interdesign from '../../assets/images/interior-design.png';
+import kaamdone from '../../assets/images/kaamdone.png';
 
 
 const categories = ['All', 'Web App', 'Mern', 'UI Design'];
 
 const projects = [
-  {
+   {
     id: 1,
-    title: 'YOUR PLACE',
-    category: 'Mern',
-    img: mernProjectImg,
-    tags: ['React', 'Node.js', 'MongoDB', 'Tailwind Css'],
-    link: 'https://udemy-learning-project-react-mern.vercel.app',
-    github: 'https://github.com/vipuls11/Udemy-learning-project-react-mern'
+    title: 'KAAM DONE',
+    category: 'Web App',
+    img: kaamdone,
+    tags: ['Next js', 'Material UI'],
+    link: 'https://www.kaamdone.com',
+    github: ''
   },
-  {
+   {
     id: 2,
+    title: 'INTERIOR DESIGNER',
+     category: 'Web App',
+    img: interdesign,
+     tags: ['Next js', 'Material UI'],
+    link: 'https://interior-design-studio-phi.vercel.app',
+    github: 'https://github.com/vipuls11/interior-design-studio'
+  },
+    {
+    id: 3,
+    title: 'SMART-ABACUS',
+    category: 'Web App',
+    img: abacusImg,
+    tags: ['React', 'Tailwind', 'Slick-Carousel',],
+    link: 'https://smart-abacus.vercel.app',
+    github: 'https://github.com/vipuls11/smart-abacus'
+  },
+   {
+    id: 4,
     title: 'AV INFO SYSTEM',
     category: 'Web App',
     img: avInfoSystemImg,
@@ -33,7 +53,17 @@ const projects = [
     github: 'https://github.com/vipuls11/av-info-system-16-05-2024'
   },
   {
-    id: 3,
+    id: 5,
+    title: 'YOUR PLACE',
+    category: 'Mern',
+    img: mernProjectImg,
+    tags: ['React', 'Node.js', 'MongoDB', 'Tailwind Css'],
+    link: 'https://udemy-learning-project-react-mern.vercel.app',
+    github: 'https://github.com/vipuls11/Udemy-learning-project-react-mern'
+  },
+ 
+  {
+    id: 6,
     title: 'OPENCLAW AI',
     category: 'Web App',
     img: openclawAiImg,
@@ -41,17 +71,9 @@ const projects = [
     link: 'https://open-claw-ai.vercel.app/',
     github: 'https://github.com/vipuls11/OpenClaw-AI'
   },
+
   {
-    id: 4,
-    title: 'SMART-ABACUS',
-    category: 'Web App',
-    img: abacusImg,
-    tags: ['React', 'Tailwind', 'Slick-Carousel',],
-    link: 'https://smart-abacus.vercel.app',
-    github: 'https://github.com/vipuls11/smart-abacus'
-  },
-  {
-    id: 5,
+    id: 7,
     title: 'Job Portal',
     category: 'UI Design',
     img: jobPortalImg,
