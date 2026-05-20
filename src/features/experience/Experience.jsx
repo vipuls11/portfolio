@@ -6,7 +6,7 @@ import GlassCard from '../../components/openclaw/GlassCard';
 const workHistory = [
   {
     company: 'Synergy Connect Data Innovative Pvt. Ltd.',
-    role: 'UI Developer',
+    role: 'Frontend Developer',
     duration: 'feb 2025 - Present',
     location: 'Mumbai',
     description: `Designed and developed responsive, user-friendly UI for CMS websites with
