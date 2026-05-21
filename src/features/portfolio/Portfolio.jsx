@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Github, Code2 } from 'lucide-react';
+import { ExternalLink, Github, Code2, ArrowRight } from 'lucide-react';
 import GlassCard from '../../components/openclaw/GlassCard';
 
 // Import images from assets
@@ -83,9 +83,13 @@ const projects = [
   }
 ];
 
+
 const Portfolio = () => {
   const [activeFilter, setActiveFilter] = useState('All');
-
+   const [visibleCount, setVisibleCount] = useState(4);
+  const handleShowMore = () => {
+    setVisibleCount((prev) => prev + 4);
+  };
   const filteredProjects = activeFilter === 'All' 
     ? projects 
     : projects.filter(p => p.category === activeFilter);
@@ -118,7 +122,8 @@ const Portfolio = () => {
 
       <motion.div layout className="grid grid-cols-1 md:grid-cols-2 gap-8">
         <AnimatePresence mode='popLayout'>
-          {filteredProjects.map((project) => (
+          {/* {filteredProjects.map((project) => ( */}
+             {filteredProjects.slice(0, visibleCount).map((project) => (
             <motion.div
               key={project.id}
               layout
@@ -149,6 +154,13 @@ const Portfolio = () => {
               </GlassCard>
             </motion.div>
           ))}
+
+              {/* Show button only if more data exists */}
+      {visibleCount < filteredProjects.length && (
+        <button onClick={handleShowMore} className="w-fit bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-8 py-4 rounded-2xl font-bold flex items-center hover:bg-slate-800 dark:hover:bg-slate-200 transition-all">
+          Show More Works <ArrowRight className="ml-2" size={20} />
+        </button>
+      )}
         </AnimatePresence>
       </motion.div>
     </section>
