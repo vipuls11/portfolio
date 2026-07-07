@@ -19,6 +19,9 @@ const Home = () => {
   const projects = [
     { id: 1, title: 'Society Management', category: 'Web App', img: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500' },
     { id: 2, title: 'Mewalal Pasta And Salad', category: 'Restaurant', img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500' },
+    { id: 3, title: 'Gritpulse', category: 'Web App', img: 'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=500"' },
+    { id: 4, title: 'KaamDone', category: 'Web App', img: 'https://media.licdn.com/dms/image/v2/D4D22AQEK5f94yhro0g/feedshare-image-high-res/B4DZ4u0lRMGcAU-/0/1778901997767?e=1784764800&v=beta&t=tgVPJoqQDTNmjpbkD3Mx3LpeuTI6zlgoegXeDfW0pvQ' },
+    { id: 5, title: 'Food BiteCraft', category: 'Restaurant', img: 'https://media.licdn.com/dms/image/v2/D4D22AQHeVEBhUC3tyg/feedshare-image-high-res/B4DZ89VJLCIIAU-/0/1783440381876?e=1784764800&v=beta&t=_nZ6d4pLNKGXBAx9k2iuIdub_kNXIHSWbUkBsGAwW8w' },
   ];
 
   return (
